@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Customization Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/Frame 427318985.png" alt="Logo" class="blink_image">
+                <h2>vibeygiftoy</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top">
+                    <ul>
+                        <li><a href="home.html" class="header_link_active">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="header_part_2_bottom" id="header-placeholder-change">
+                    <input type="text" placeholder="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Clem Onojeghuo.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Account Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>🎁 Order/Delivery Notifications</h3>
+                    <p>
+                        We offer fast and reliable delivery to ensure your gifts arrive fresh, on time, and beautifully packaged. Choose from standard, express, or same-day delivery options at checkout
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== SECTION 1 =================== -->
+    <section class="section_1_container">
+        <div class="section_1_left">
+            <img src="assets/section_1_left_image.png" alt="Section 1 Image">
+        </div>
+        <div class="section_1_right">
+            <h2>Wrapped with Love</h2>
+            <p>
+                Every gift tells a story — add your personal touch with thoughtful wrapping and heartfelt notes
+            </p>
+            <div class="section_1_right_flex">
+                <div class="section_1_right_flex">
+                    <button onclick="window.location.href='categories.html'">Explore now</button>
+                    <h5 onclick="window.location.href='enquiry.html'"><span>Enquiry</span></h5>
+                </div>
+                <div class="section_1_right_flex_1">
+                    <div>
+                        <img src="assets/Group 30710.png" alt="Section 1 Right Image">
+                        <h3>+</h3>
+                    </div>
+                    <div>
+                        <h4>4.9k Ratings+</h4>
+                        <p>Trusted by 50k customers</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 2 =================== -->
+    <section class="section_2">
+        <h2>Why Choose Us</h2>
+        <div class="section_2_container">
+            <div class="section_2_blog">
+                <img src="assets/Christmas Gift Wrapping Ideas – 18 Creative Ways… 1.png" alt="Curated Gift Collections">
+                <h2>Curated Gift Collections</h2>
+            </div>
+            <div class="section_2_blog">
+                <img src="assets/This Night Lights item by ARTOPSHK has 3088… 2.png" alt="Persinalization options">
+                <h2>Persinalization options</h2>
+            </div>
+            <div class="section_2_blog">
+                <img src="assets/🚚✨ “Fantastic delivery service!” – Manmohan… 2.png" alt="Fast & Reliable Delivery">
+                <h2>Fast & Reliable Delivery</h2>
+            </div>
+            <div class="section_2_blog">
+                <img src="assets/Qr code scanning with characters _ Premium Vector 2.png" alt="Easy & Secure Payments">
+                <h2>Easy & Secure Payments</h2>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 3 =================== -->
+    <section class="section_3">
+        <h2>Featured Collections</h2>
+        <div class="section_3_container">
+            <div class="section_3_blog">
+                <div>
+                    <img src="assets/image 35.png" alt="Section 3 Image">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="section_3_blog">
+                <div>
+                    <img src="assets/image 36.png" alt="Section 3 Image">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="section_3_blog">
+                <div>
+                    <img src="assets/image 35.png" alt="Section 3 Image">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="section_3_blog">
+                <div>
+                    <img src="assets/image 35.png" alt="Section 3 Image">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CUSTOMIZE CONTAINER =================== -->
+    <div class="customize_conatiner" id="customize-container">
+        <h2>Gift Customization Details Form</h2>
+        <div class="customize_flex">
+            <div>
+                <h2>Recipient’s Name</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div>
+                <h2>Color choice</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div>
+                <h2>Date/month/year</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+        </div>
+        <div class="customize_flex">
+            <div>
+                <h2>Fonts style</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div>
+                <h2>Custom Message</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div class="customize_upload_box">
+                <div class="customize_upload_icon" id="customize_uploadBtn"><i class="ri-upload-line"></i></div>
+                <div class="customize_loader" id="customize_loader"></div>
+                <img src="assets/image 35.png" alt="Customize Image" class="customize_result_img" id="customize_resultImg">
+            </div>
+        </div>
+        <div class="customize_flex">
+            <div>
+                <img src="assets/image 9.png" alt="Customize Image">
+            </div>
+            <div class="customize_flex_1">
+                <div>
+                    <input type="radio">
+                    <h2>Yes</h2>
+                </div>
+                <div>
+                    <input type="radio">
+                    <h2>No</h2>
+                </div>
+            </div>
+            <div class="customize_button">
+                <button id="open-customize-part-1-container">Submit</button>
+            </div>
+        </div>
+        <div class="customize_success">
+            <h2>Customization details updated success</h2>
+            <h3>Check Your Dashboard</h3>
+        </div>
+    </div>
+
+    <!-- ===================== SECTION 4 =================== -->
+    <section class="section_4">
+        <h2>Special offer & discounts</h2>
+        <div class="section_4_container">
+            <div class="section_4_left">
+                <h2 id="offerText">
+                    SEASON <span>COLLECTIONS</span> GET <span>30%</span>
+                </h2>
+                <h3>"Unwrap the Joy – Special Offers Just for You!"</h3>
+                <p>
+                    Celebrate every moment with thoughtful gifts at irresistible prices. Discover handpicked treasures for every occasion – now on limited-time discount!
+                </p>
+            </div>
+            <div class="section_4_right">
+                <img src="assets/image 8.png" alt="Section 4 Image">
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== SECTION 5 =================== -->
+    <section class="section_5">
+        <h2>Frequently Asked Questions</h2>
+        <div class="section_5_container">
+            <div class="section_5_blog">
+                <i class="ri-arrow-down-s-line"></i>
+                <h2>1. What types of gifts do you offer?</h2>
+                <p>
+                    We offer a wide range of gifts for all occasions—birthdays, anniversaries, weddings, corporate events, and more. 
+                    Our collection includes personalized items, luxury hampers, home décor, custom keepsakes, and curated gift boxes.
+                </p>
+            </div>
+            <div class="section_5_blog">
+                <i class="ri-arrow-down-s-line"></i>
+                <h2>2. Do you offer gift wrapping or personalized messages?</h2>
+                <p>
+                    Yes! We offer free gift wrapping and the option to include a personalized message with every order. Simply select the option during checkout.
+                </p>
+            </div>
+            <div class="section_5_blog">
+                <i class="ri-arrow-down-s-line"></i>
+                <h2>3. How long does delivery take?</h2>
+                <p>
+                    Delivery times vary depending on your location and the product. Standard shipping usually takes 3–7 business days, while express shipping is available for 1–3 day delivery. 
+                    Custom/personalized items may take an extra 1–2 days for processing.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <img src="assets/Frame 427318985.png" alt="Logo" class="blink_image">
+                <h2>vibeygiftoy</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Career</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Vibeygif@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 Giftey. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ===================== SCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>

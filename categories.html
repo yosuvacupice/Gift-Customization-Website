@@ -1,0 +1,610 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gift Customization Website</title>
+    <!-- ===================== CSS =================== -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- ================== FONTS ================== -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&display=swap" rel="stylesheet">
+
+    <!-- ======================= ICONS ======================== -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ====================== HEADER ==================== -->
+    <header>
+        <div class="header_container">
+            <div class="header_part_1">
+                <img src="assets/Frame 427318985.png" alt="Logo" class="blink_image">
+                <h2>vibeygiftoy</h2>
+            </div>
+            <div class="header_part_2">
+                <div class="header_part_2_top">
+                    <ul>
+                        <li><a href="home.html">Home</a></li>
+                        <li><a href="categories.html" class="header_link_active">Categories</a></li>
+                        <li><a href="gallery.html">Gallery</a></li>
+                        <li><a href="blogs.html">Blogs</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                    </ul>
+                </div>
+                <div class="header_part_2_bottom" id="header-placeholder-change">
+                    <input type="text" placeholder="Search">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+            </div>
+            <div class="header_part_3">
+                <img src="assets/Photo by Clem Onojeghuo.png" alt="Header Profile Image" id="header-img">
+                <div class="header_image_popup" id="header-image-popup">
+                    <h2>My Accounts</h2>
+                    <ul>
+                        <li><a href="personal.html">Account Information</a></li>
+                        <li><a href="myorder.html">My Order</a></li>
+                        <li><a href="tracking.html">Tracking Order</a></li>
+                        <li><a href="password.html">Password Manager</a></li>
+                        <li><a href="logout.html">Logout</a></li>
+                    </ul>
+                </div>
+                <i class="fa-regular fa-heart" onclick="window.location.href='whislist.html'"></i>
+                <i class="ri-shopping-cart-2-line" onclick="window.location.href='cart.html'"></i>
+                <i class="fa-regular fa-bell" id="header-icon"></i>
+                <div id="header-icon-container">
+                    <button id="header-icon-container-close-btn">X</button>
+                    <h3>🎁 Order/Delivery Notifications</h3>
+                    <p>
+                        We offer fast and reliable delivery to ensure your gifts arrive fresh, on time, and beautifully packaged. Choose from standard, express, or same-day delivery options at checkout
+                    </p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- ===================== CATEGORY SECTION 1 ==================== -->
+    <section class="category_section_1" id="category-container-1">
+        <div>
+            <img src="assets/image 48.png" alt="Category Section 1 Image 1">
+        </div>
+        <div>
+            <img src="assets/image 49.png" alt="Category Section 1 Image 2">
+        </div>
+        <div>
+            <img src="assets/image 50.png" alt="Category Section 1 Image 3">
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORY SECTION 2 ==================== -->
+    <section class="category_section_2" id="category-container-2">
+        <h2>categories</h2>
+        <h3>Filter section</h3>
+        <div class="category_section_2_container">
+            <div class="category_section_2_left">
+                <div class="category_dropdown_container">
+                    <div class="dropdown_box">
+                        <div class="dropdown_btn">
+                            <h2>Occasion</h2>
+                            <i class="ri-arrow-down-s-line dropdown_icon" data-target="occasion-dropdown"></i>
+                        </div>
+                        <div class="dropdown_content" id="occasion-dropdown">
+                            <h2>Occasion</h2>
+                            <div>
+                                <input type="radio">
+                                <h3>Birthday</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Anniversary</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Wedding</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Engagement</h3>
+                            </div>
+                            <section>
+                                <button>Submit</button>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="dropdown_box">
+                        <div class="dropdown_btn">
+                            <h2>Gift type</h2>
+                            <i class="ri-arrow-down-s-line dropdown_icon" data-target="gift-dropdown"></i>
+                        </div>
+                        <div class="dropdown_content" id="gift-dropdown">
+                            <h2>Gift type</h2>
+                            <div>
+                                <input type="radio">
+                                <h3>Personalized</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Home Decor</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Tech Gadgets</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Toys & Games</h3>
+                            </div>
+                            <section>
+                                <button>Submit</button>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="dropdown_box">
+                        <div class="dropdown_btn">
+                            <h2>Price type </h2>
+                            <i class="ri-arrow-down-s-line dropdown_icon" data-target="price-dropdown"></i>
+                        </div>
+                        <div class="dropdown_content" id="price-dropdown">
+                            <h2>Price type </h2>
+                            <div>
+                                <input type="radio">
+                                <h3>Under $10</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>$10 – $25</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>$25 – $50</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Over $200</h3>
+                            </div>
+                            <section>
+                                <button>Submit</button>
+                            </section>
+                        </div>
+                    </div>
+                    <div class="dropdown_box">
+                        <div class="dropdown_btn">
+                            <h2>Delivery</h2>
+                            <i class="ri-arrow-down-s-line dropdown_icon" data-target="delivery-dropdown"></i>
+                        </div>
+                        <div class="dropdown_content" id="delivery-dropdown">
+                            <h2>Delivery</h2>
+                            <div>
+                                <input type="radio">
+                                <h3>Same-Day</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Next-Day</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Scheduled</h3>
+                            </div>
+                            <div>
+                                <input type="radio">
+                                <h3>Express</h3>
+                            </div>
+                            <section>
+                                <button>Submit</button>
+                            </section>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="category_section_2_right">
+                <button id="open-category-container-4">Explore now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORY SECTION 3 ==================== -->
+    <section class="category_section_3_container" id="category-container-3">
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 54.png" alt="The Picture Cup set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Picture Cup set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 20.png" alt="The Gadget accessories">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Gadget accessories</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 21.png" alt="The Picture Frame set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Picture Frame set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 22.png" alt="The subscribtion set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The subscribtion set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 23.png" alt="The Greeting Frame set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Greeting Frame set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 24.png" alt="The Flower Combo set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Flower Combo set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 25.png" alt="The Toys Combo set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Toys Combo set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 26.png" alt="The Stationary Sets">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Stationary Sets</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 27.png" alt="The Picture Frame set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Picture Frame set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 15.png" alt="The Picture Frame set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Picture Frame set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 18.png" alt="The Picture clock set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Picture clock set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+        <div class="category_section_3_blog">
+            <div>
+                <img src="assets/image 19.png" alt="The Family Frame set">
+                <i class="fa-regular fa-heart heart_change_icon"></i>
+            </div>
+            <h2>The Family Frame set</h2>
+            <h3>Rs: 1000 Per Package</h3>
+            <div>
+                <button onclick="window.location.href='cart.html'">Shop now</button>
+                <button class="open-customize-container">Customize</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CATEGORY SECTION 4 =================== -->
+    <section class="category_section_4" id="category-container-4">
+        <img src="assets/image 46.png" alt="Category Section 3 Image">
+        <section class="category_section_3_container">
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 52.png" alt="The Picture Cup set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 53.png" alt="The Gadget accessories">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 54.png" alt="The Picture Frame set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 12.png" alt="The subscribtion set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Billow set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 52.png" alt="The Greeting Frame set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 13.png" alt="The Flower Combo set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 14.png" alt="The Toys Combo set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 55.png" alt="The Stationary Sets">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 16.png" alt="The Picture Frame set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 17.png" alt="The Picture Frame set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 11.png" alt="The Picture clock set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+            <div class="category_section_3_blog">
+                <div>
+                    <img src="assets/image 56.png" alt="The Family Frame set">
+                    <i class="fa-regular fa-heart heart_change_icon"></i>
+                </div>
+                <h2>The Picture Frame set</h2>
+                <h3>Rs: 1000 Per Package</h3>
+                <div>
+                    <button onclick="window.location.href='cart.html'">Shop now</button>
+                    <button class="open-customize-container">Customize</button>
+                </div>
+            </div>
+        </section>
+    </section>
+
+    <!-- ===================== CUSTOMIZE CONTAINER =================== -->
+    <div class="customize_conatiner" id="customize-container">
+        <h2>Gift Customization Details Form</h2>
+        <div class="customize_flex">
+            <div>
+                <h2>Recipient’s Name</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div>
+                <h2>Color choice</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div>
+                <h2>Date/month/year</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+        </div>
+        <div class="customize_flex">
+            <div>
+                <h2>Fonts style</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div>
+                <h2>Custom Message</h2>
+                <input type="text" class="placeholder_change" placeholder="">
+            </div>
+            <div class="customize_upload_box">
+                <div class="customize_upload_icon" id="customize_uploadBtn"><i class="ri-upload-line"></i></div>
+                <div class="customize_loader" id="customize_loader"></div>
+                <img src="assets/image 35.png" alt="Customize Image" class="customize_result_img" id="customize_resultImg">
+            </div>
+        </div>
+        <div class="customize_flex">
+            <div>
+                <img src="assets/image 9.png" alt="Customize Image">
+            </div>
+            <div class="customize_flex_1">
+                <div>
+                    <input type="radio">
+                    <h2>Yes</h2>
+                </div>
+                <div>
+                    <input type="radio">
+                    <h2>No</h2>
+                </div>
+            </div>
+            <div class="customize_button">
+                <button id="open-customize-part-1-container">Submit</button>
+            </div>
+        </div>
+        <div class="customize_success">
+            <h2>Customization details updated success</h2>
+            <h3>Check Your Dashboard</h3>
+        </div>
+    </div>
+
+    <!-- ====================== FOOTER ==================== -->
+    <footer>
+        <div class="footer_top">
+            <div class="footer_part_1">
+                <img src="assets/Frame 427318985.png" alt="Logo" class="blink_image">
+                <h2>vibeygiftoy</h2>
+            </div>
+            <div class="footer_part_2">
+                <h3>Customer Service</h3>
+                <h3>My Account</h3>
+                <h3>Checkup</h3>
+                <h3>FAQ</h3>
+                <h3>Return</h3>
+            </div>
+            <div class="footer_part_3">
+                <h3>Company</h3>
+                <h3>About us</h3>
+                <h3>Blogs</h3>
+                <h3>Contact us</h3>
+                <h3>Career</h3>
+            </div>
+            <div class="footer_part_4">
+                <h3>Our information</h3>
+                <h3>Privacy</h3>
+                <h3>Terms & Condition</h3>
+                <h3>Customer Feed back</h3>
+            </div>
+            <div class="footer_part_5">
+                <h3>Mobile: 123-456-789</h3>
+                <h3>Email_Vibeygif@gmail.com</h3>
+                <h3>Address : 12,,north city-001</h3>
+                <div class="footer_social_links">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <i class="fa-brands fa-facebook"></i>
+                    <i class="fa-brands fa-instagram"></i>
+                </div>
+            </div>
+        </div>
+        <div class="footer_bottom">
+            <p>© 2025 Giftey. co. All rights reserved.</p>
+            <h3>Terms & Conditions | Privacy Policy</h3>
+        </div>
+    </footer>
+
+    <!-- ===================== SCRIPT ==================== -->
+    <script src="script.js"></script>
+</body>
+</html>
